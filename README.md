@@ -4,7 +4,6 @@
 **Organization:** Software Corp.  
 **Project:** Enterprise Smart Parking Platform  
 **Live Board:** [Software Corp. Smart Parking Platform (Trello)](https://trello.com/b/KkJ0R5CM)  
-**Final Submission:** The comprehensive, compiled project report (PDF) is submitted via Canvas.
 
 ---
 
