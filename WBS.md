@@ -75,9 +75,9 @@
 
 ```mermaid
 gantt
+    todayMarker off
     title Smart Parking Platform - 16-Week Project Timeline
-    dateFormat  YYYY-MM-DD
-    axisFormat  %b %d
+    dateFormat YYYY-MM-DD
 
     section Phase 1: Planning & Scope
     Project Kickoff & SRS Formulation       :done,    task1, 2026-09-01, 2026-09-14
